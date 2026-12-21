@@ -61,6 +61,15 @@
                         >/gnd/search?...</a
                     >
                 </dd>
+                <dt>Geosuche</dt>
+                <dd>
+                    <a
+                        th:with="url=@{/gnd/search(location='50.933333,6.95 51.221719,6.77616 50.776388,6.083333', format='json')}"
+                        th:href="${url}"
+                        th:text="${url}"
+                        >/gnd/search?...</a
+                    >
+                </dd>
                 <dt>Filter</dt>
                 <dd>
                     <a
